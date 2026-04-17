@@ -1,0 +1,695 @@
+[15-Apr-2026 21:02:27 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:02:27 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Payment method criado, registrando...
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Payment method registrado diretamente
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] inicialize() chamado
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Payment method criado, registrando...
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] Payment method registrado diretamente
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] inicialize() chamado
+[15-Apr-2026 21:02:28 UTC] [PARCELOW] settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] Payment method criado, registrando...
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] Payment method registrado diretamente
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] inicialize() chamado
+[15-Apr-2026 21:02:29 UTC] [PARCELOW] settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] Payment method criado, registrando...
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] Payment method registrado diretamente
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] inicialize() chamado
+[15-Apr-2026 21:03:00 UTC] [PARCELOW] settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] WCPPA_Parcelow_Blocks_Support class found
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Already registered methods: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => cheque
+    [4] => paypal
+    [5] => bacs
+    [6] => cod
+    [7] => 
+    [8] => ppcp-pwc
+    [9] => ppcp-bancontact
+    [10] => ppcp-blik
+    [11] => ppcp-eps
+    [12] => ppcp-ideal
+    [13] => ppcp-mybank
+    [14] => ppcp-p24
+    [15] => ppcp-trustly
+    [16] => ppcp-multibanco
+)
+
+[15-Apr-2026 21:03:46 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:03:46 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Payment method initialized
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Registering new payment method...
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Payment method registered directly
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] Registered methods after: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => cheque
+    [4] => paypal
+    [5] => bacs
+    [6] => cod
+    [7] => 
+    [8] => ppcp-pwc
+    [9] => ppcp-bancontact
+    [10] => ppcp-blik
+    [11] => ppcp-eps
+    [12] => ppcp-ideal
+    [13] => ppcp-mybank
+    [14] => ppcp-p24
+    [15] => ppcp-trustly
+    [16] => ppcp-multibanco
+    [17] => parcelow
+)
+
+[15-Apr-2026 21:03:46 UTC] [PARCELOW] parcelow IS REGISTERED!
+[15-Apr-2026 21:03:46 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:03:46 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_active() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_available() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] get_payment_method_script_handles() chamado
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Script registrado: wc-parcelow-blocks-integration
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_active() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_available() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] get_payment_method_script_handles() chamado
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Script registrado: wc-parcelow-blocks-integration
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_active() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_available() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] get_payment_method_script_handles() chamado
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Script registrado: wc-parcelow-blocks-integration
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_active() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_available() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] get_payment_method_data() chamado
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Payment data: Array
+(
+    [id] => parcelow
+    [title] => Parcelow - Pague parcelado e em reais.
+    [description] => Pagamento via Parcelow com cartão de crédito
+    [supports] => Array
+        (
+            [0] => products
+            [1] => credit_card
+        )
+
+    [placeholder] => Parcelow - Pague parcelado e em reais.
+    [ariaLabel] => Parcelow - Pague parcelado e em reais. Payment
+    [showIcon] => 1
+    [icon] => https://mauricioluizs20.sg-host.com/application/wp-content/plugins/parcelow/assets/imgs/card.png
+    [translations] => Array
+        (
+            [placeholder] => Parcelow - Pague parcelado e em reais.
+        )
+
+)
+
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_active() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_available() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] get_payment_method_script_handles() chamado
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Script registrado: wc-parcelow-blocks-integration
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_active() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]is_available() called for: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] get_payment_method_script_handles() chamado
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Script registrado: wc-parcelow-blocks-integration
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] WCPPA_Parcelow_Blocks_Support class found
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Already registered methods: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => ppcp-axo-gateway
+    [4] => cheque
+    [5] => paypal
+    [6] => bacs
+    [7] => cod
+    [8] => 
+    [9] => ppcp-pwc
+    [10] => ppcp-bancontact
+    [11] => ppcp-blik
+    [12] => ppcp-eps
+    [13] => ppcp-ideal
+    [14] => ppcp-mybank
+    [15] => ppcp-p24
+    [16] => ppcp-trustly
+    [17] => ppcp-multibanco
+)
+
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Payment method initialized
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Registering new payment method...
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Payment method registered directly
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] Registered methods after: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => ppcp-axo-gateway
+    [4] => cheque
+    [5] => paypal
+    [6] => bacs
+    [7] => cod
+    [8] => 
+    [9] => ppcp-pwc
+    [10] => ppcp-bancontact
+    [11] => ppcp-blik
+    [12] => ppcp-eps
+    [13] => ppcp-ideal
+    [14] => ppcp-mybank
+    [15] => ppcp-p24
+    [16] => ppcp-trustly
+    [17] => ppcp-multibanco
+    [18] => parcelow
+)
+
+[15-Apr-2026 21:03:47 UTC] [PARCELOW] parcelow IS REGISTERED!
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:03:47 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] WCPPA_Parcelow_Blocks_Support class found
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Already registered methods: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => ppcp-axo-gateway
+    [4] => cheque
+    [5] => paypal
+    [6] => bacs
+    [7] => cod
+    [8] => 
+    [9] => ppcp-pwc
+    [10] => ppcp-bancontact
+    [11] => ppcp-blik
+    [12] => ppcp-eps
+    [13] => ppcp-ideal
+    [14] => ppcp-mybank
+    [15] => ppcp-p24
+    [16] => ppcp-trustly
+    [17] => ppcp-multibanco
+)
+
+[15-Apr-2026 21:03:48 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:03:48 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Payment method initialized
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Registering new payment method...
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Payment method registered directly
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] Registered methods after: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => ppcp-axo-gateway
+    [4] => cheque
+    [5] => paypal
+    [6] => bacs
+    [7] => cod
+    [8] => 
+    [9] => ppcp-pwc
+    [10] => ppcp-bancontact
+    [11] => ppcp-blik
+    [12] => ppcp-eps
+    [13] => ppcp-ideal
+    [14] => ppcp-mybank
+    [15] => ppcp-p24
+    [16] => ppcp-trustly
+    [17] => ppcp-multibanco
+    [18] => parcelow
+)
+
+[15-Apr-2026 21:03:48 UTC] [PARCELOW] parcelow IS REGISTERED!
+[15-Apr-2026 21:03:48 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:03:48 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:03:52 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:03:52 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] WCPPA_Parcelow_Blocks_Support class found
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] Already registered methods: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => cheque
+    [4] => paypal
+    [5] => bacs
+    [6] => cod
+    [7] => 
+    [8] => ppcp-pwc
+    [9] => ppcp-bancontact
+    [10] => ppcp-blik
+    [11] => ppcp-eps
+    [12] => ppcp-ideal
+    [13] => ppcp-mybank
+    [14] => ppcp-p24
+    [15] => ppcp-trustly
+    [16] => ppcp-multibanco
+)
+
+[15-Apr-2026 21:03:53 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:03:53 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] Payment method initialized
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] Registering new payment method...
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] Payment method registered directly
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] Registered methods after: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => cheque
+    [4] => paypal
+    [5] => bacs
+    [6] => cod
+    [7] => 
+    [8] => ppcp-pwc
+    [9] => ppcp-bancontact
+    [10] => ppcp-blik
+    [11] => ppcp-eps
+    [12] => ppcp-ideal
+    [13] => ppcp-mybank
+    [14] => ppcp-p24
+    [15] => ppcp-trustly
+    [16] => ppcp-multibanco
+    [17] => parcelow
+)
+
+[15-Apr-2026 21:03:53 UTC] [PARCELOW] parcelow IS REGISTERED!
+[15-Apr-2026 21:03:53 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:03:53 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] WCPPA_Parcelow_Blocks_Support class found
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Already registered methods: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => cheque
+    [4] => paypal
+    [5] => bacs
+    [6] => cod
+    [7] => 
+    [8] => ppcp-pwc
+    [9] => ppcp-bancontact
+    [10] => ppcp-blik
+    [11] => ppcp-eps
+    [12] => ppcp-ideal
+    [13] => ppcp-mybank
+    [14] => ppcp-p24
+    [15] => ppcp-trustly
+    [16] => ppcp-multibanco
+)
+
+[15-Apr-2026 21:04:28 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:04:28 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Payment method initialized
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Registering new payment method...
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Payment method registered directly
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Registered methods after: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => cheque
+    [4] => paypal
+    [5] => bacs
+    [6] => cod
+    [7] => 
+    [8] => ppcp-pwc
+    [9] => ppcp-bancontact
+    [10] => ppcp-blik
+    [11] => ppcp-eps
+    [12] => ppcp-ideal
+    [13] => ppcp-mybank
+    [14] => ppcp-p24
+    [15] => ppcp-trustly
+    [16] => ppcp-multibanco
+    [17] => parcelow
+)
+
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] parcelow IS REGISTERED!
+[15-Apr-2026 21:04:28 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:04:28 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Plugin carregado, WC version: unknown
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] WooCommerce Blocks loaded: no
+[15-Apr-2026 21:04:28 UTC] [PARCELOW] Blocks loaded executado
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] Type registration hook executado
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] Registry class: Automattic\WooCommerce\Blocks\Payments\PaymentMethodRegistry
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] WCPPA_Parcelow_Blocks_Support class found
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] Already registered methods: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => ppcp-axo-gateway
+    [4] => cheque
+    [5] => paypal
+    [6] => bacs
+    [7] => cod
+    [8] => 
+    [9] => ppcp-pwc
+    [10] => ppcp-bancontact
+    [11] => ppcp-blik
+    [12] => ppcp-eps
+    [13] => ppcp-ideal
+    [14] => ppcp-mybank
+    [15] => ppcp-p24
+    [16] => ppcp-trustly
+    [17] => ppcp-multibanco
+)
+
+[15-Apr-2026 21:04:29 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:04:29 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] Payment method initialized
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] Registering new payment method...
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] Registrado via container
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] Payment method registered directly
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] Registered methods after: Array
+(
+    [0] => stripe
+    [1] => ppcp-gateway
+    [2] => ppcp-credit-card-gateway
+    [3] => ppcp-axo-gateway
+    [4] => cheque
+    [5] => paypal
+    [6] => bacs
+    [7] => cod
+    [8] => 
+    [9] => ppcp-pwc
+    [10] => ppcp-bancontact
+    [11] => ppcp-blik
+    [12] => ppcp-eps
+    [13] => ppcp-ideal
+    [14] => ppcp-mybank
+    [15] => ppcp-p24
+    [16] => ppcp-trustly
+    [17] => ppcp-multibanco
+    [18] => parcelow
+)
+
+[15-Apr-2026 21:04:29 UTC] [PARCELOW] parcelow IS REGISTERED!
+[15-Apr-2026 21:04:29 UTC] [PARCELOW]initialize() called, name: parcelow
+[15-Apr-2026 21:04:29 UTC] [PARCELOW]initialize() settings: Array
+(
+    [enabled] => yes
+    [ambiente] => 0
+    [host_sandbox] => https://sandbox-2.parcelow.com
+    [partner_reference] => CHEFINHO GOURMET INC
+    [client_id_sandbox] => 215
+    [secret_key_sandbox] => i7SE9eprahWInv3HaBbaYzsUO9V7RJK7dysox9ig
+    [host_producao] => https://app.parcelow.com
+    [client_id_producao] => 1208
+    [secret_key_producao] => IXsfdZL5fQ7VvC6q9rsIz63IHQeZyEYiRb5DmoXt
+    [metodo_pagto_parcelow] => Parcelow - Pague parcelado e em reais.
+    [webHook] => https://mauricioluizs20.sg-host.com/wc-api/parcelow_webhook
+    [parc_val_aprox] => 0
+    [parc_dolar_atual] => 
+)
+

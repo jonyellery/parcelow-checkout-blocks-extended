@@ -1,0 +1,45 @@
+.box_cbk_parcela{
+    cursor: pointer;
+    background-color: #fff;
+}
+.box_cbk_parcela:hover{
+    cursor: pointer;
+    background-color: #f5f5f5;
+}
+.box_cbk_parcela_font2{
+    color: #777;
+}
+.pgto_parcelow{
+    position: relative; padding: 1em; margin: 1em 0;  font-size: .92em;  border-radius: 2px; line-height: 1.8; background-color: #efefef; color: #515151;
+}
+.pgto_parcelow:before{
+    content: '';  display: block; border: 1em solid #dfdcde; border-right-color: transparent; border-left-color: transparent; border-top-color: transparent; border-bottom-color: #efefef; position: absolute; top: -0.75em; left: 0; margin: -1em 0 0 2em;
+}
+.otherpayment{
+    color: #FFFFFF;
+}
+.msgparcelas{
+    font-size: 0.8em;
+}
+.close{
+    font-size: 40px;
+    margin-top: -21px;
+    color: #ebebeb;
+    text-decoration: none;
+}
+.close:hover{
+    color:#ebebeb;
+}
+.modalparcelas{
+    color: #0AA3EB; 
+    font-weight: 500; 
+    font-size:1.2em; 
+    display: block;
+}
+.modalparcelas:hover{
+    color: #0AA3EB; 
+    border:none;
+}
+.modalparcelas:focus{
+    outline:none;
+}
